@@ -1,0 +1,7 @@
+{
+  "name": "Copy of InvoiceMaster Pro",
+  "description": "A professional-grade invoice management system featuring dynamic item calculation, automatic status watermarking, and print-ready PDF generation.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
